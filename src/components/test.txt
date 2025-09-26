@@ -1,0 +1,154 @@
+/*
+const AboutArea = ({ aboutInfo }) => {
+  return (
+    <div className="container">
+      <div className="about d-flex justify-content-between">
+        <div className="abouttitle">
+          <p>About Casa Service</p>
+          <h2>{aboutInfo.title}</h2>
+        </div>
+        <div className="joinnow">
+          <p>{aboutInfo.description}</p>
+          <button type="button" className="joinnow">{aboutInfo.buttonText}</button>
+        </div>
+      </div>
+
+      <div className="carditems d-flex justify-content-between">
+        {aboutInfo.cards.map((card, index) => (
+          <div key={index} className="aboutcard d-flex flex-column justify-content-between">
+            <h3>{card.title}</h3>
+            <img src={card.imgSrc} alt={card.imgAlt} style={{ width: 56, height: 56 }} />
+            <p>{card.text}</p>
+          </div>
+        ))}
+      </div>
+    </div>
+  );
+};
+
+// Default props in case data is not passed
+AboutArea.defaultProps = {
+  aboutInfo: aboutData,
+};
+
+export default AboutArea;
+*/
+
+    const featureData = [
+    {
+        title: 'Sales overview from Previous Day',
+        icon: 'images/Icon info.png',
+        image: 'images/Chart.png',
+        imageAlt: 'Chart',
+        footer: {
+            icon: 'images/Icon.png',
+            text: 'Avg. sale: $104.16 / per transaction',
+        },
+        className: 'cardsales',
+        layout: 'default',
+    },
+    {
+        title: 'Factoring Possible Amount',
+        icon: 'images/Icon amount.png',
+        image: 'images/card content.png',
+        imageAlt: 'Available Amount',
+        footer: null,
+        className: 'cardamount',
+        layout: 'defalut',
+    },
+    {
+        title: 'Secure & Streamlined Workflow',
+        icon: 'images/Icon workflow.png',
+        image: 'images/Card contet3.png',
+        imageAlt: 'Total Balance',
+        footer: null,
+        className: 'cardworkflow',
+        layout: 'default'
+    },
+    {
+        title: 'Connect Your Business',
+        text: 'Sign up and link your credit card processor or POS system with CASA. We support all major payment providers.',
+        image: 'images/Sign Up.png',
+        imageAlt: 'Sign Up',
+        footer: {
+            icon: 'images/checkicon.png',
+            text1: 'Fast approval & easy integration',
+            text2: 'No impact on your credit score',
+        },
+        className: 'connect',
+        layout: 'paymentStep',
+    },
+    {
+        title: 'Transactions for Early Payment',
+        text: 'Every morning, your previous day’s credit card transactions are automatically submitted for funding.',
+        image: 'images/transaction.png',
+        imageAlt: 'Transaction',
+        footer: {
+            icon: 'images/checkicon.png',
+            text1: 'Fast approval & easy integration',
+            text2: 'No impact on your credit score',
+        },
+        className: 'transaction',
+        layout: 'paymentStep',
+    },
+    {
+        title: 'Receive Funds & Grow',
+        text: 'Every morning, your previous day’s credit card transactions are automatically submitted for funding.',
+        image: 'images/recent user.png',
+        imageAlt: 'Recent User',
+        footer: {
+            icon: 'images/checkicon.png',
+            text1: 'Same-day or next-day payouts',
+            text2: 'Flexible repayment from future sales',
+        },
+        className: 'receive',
+        layout: 'paymentStep',
+    },
+    {
+        planName: 'Basic Plan',
+        rate: '2%',
+        discount: 'Discount Rate',
+        text: 'For businesses processing up to $10,000/month',
+        footer: {
+            icon: 'images/checkmark.png',
+            text1: 'Instant Fund Transfers',
+            text2: 'Instant Fund Transfers',
+            text3: 'Instant Fund Transfers',
+            text4: 'Instant Fund Transfers',
+        },
+        className: 'basic',
+        layout: 'pricing'
+    },
+    {
+        planName: 'Enterprise Plan',
+        rate: 'Custom Rate',
+        discount: '',
+        text: 'Tailored for high-volume businesses',
+        footer: {
+            icon: 'images/checkmark.png',
+            text1: 'Instant Fund Transfers',
+            text2: 'Instant Fund Transfers',
+            text3: 'Instant Fund Transfers',
+            text4: 'Instant Fund Transfers',
+        },
+        className: 'custom',
+        layout: 'pricing'
+    },
+    {
+        planName: 'Growth Plan',
+        rate: '1.5%',
+        discount: 'Discount Rate',
+        text: ' For businesses processing up to $10,000 – $50,000/month',
+        footer: {
+            icon: 'images/checkmark.png',
+            text1: 'Instant Fund Transfers',
+            text2: 'Instant Fund Transfers',
+            text3: 'Instant Fund Transfers',
+            text4: 'Instant Fund Transfers',
+        },
+        className: 'growth',
+        layout: 'pricing'
+    },
+    
+];
+export default featureData;
