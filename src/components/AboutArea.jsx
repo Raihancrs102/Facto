@@ -32,7 +32,7 @@ const AboutArea = () => {
   for (let index = 0; index < aboutData.cards.length; index++) {
     const card = aboutData.cards[index];
     cardItems.push(
-      <div key={index} className="aboutcard d-flex flex-column justify-content-between">
+      <div key={index} className="aboutcard">
         <h3>{card.title}</h3>
         <img src={card.imgSrc} alt={card.imgAlt} style={{ width: 56, height: 56 }} />
         <p>{card.text}</p>

@@ -199,7 +199,6 @@ body {
 }
 .carditems .aboutcard {
     width: 456px;
-    height: 408px;
     padding: 48px;
     border-radius: 25px;
     background-color: #f8f8f8;
@@ -208,13 +207,20 @@ body {
     background-color: #0f4e23;
     color: #fff;
 }
+.carditems .aboutcard:last-child p {
+    color: #ffffff;
+}
 
 .container .carditems .aboutcard h3 {
     font-size: 32px;
     font-weight: 700;
     line-height: 40px;
-    margin: 0;
+    margin-bottom: 24px;
 }
+.container .carditems .aboutcard img {
+    margin-bottom: 24px;
+}
+
 :where(.aboutcard, .cardtext, .casacontent) p {
     font-family: Manrope;
     font-weight: 400;
