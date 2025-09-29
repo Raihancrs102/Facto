@@ -9,10 +9,10 @@ const HowItWorks = () => {
       <Section
         className=''
         preTitle = 'How it works'
-        pClassName = 'howit'
+        pClassName = ''
         title = 'Simple & Fast Receive Your Payment in 3 Steps!'
         description = 'Empowering businesses with faster cash access, CASA provides a secure, fast, and flexible solution to get early payments for credit card sales.'
-        dCalasName = 'how'
+        dCalasName = ''
     />
       <FeatureCard/>
     </div>

@@ -14,9 +14,15 @@ const HeroSection = () => {
                     Instant Cash for Businesses!
                 </>
             }
-            description = 'Stop waiting months for credit card payments. CASA helps business owners access cash instantly by converting card transactions into immediate funds.'
+            description = {
+                <>
+                    Stop waiting months for credit card payments. CASA helps business owners access cash<br/>instantly by converting card transactions into immediate funds.
+                </>
+            }
             
             showButton = {true}
+            buttontype = {'button'}
+            isFirstHeading = {true}
         />
     </div> 
     </>

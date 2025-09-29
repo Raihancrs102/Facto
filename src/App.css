@@ -5,6 +5,83 @@ body {
     margin: 0;
     font-family: "Roboto", sans-serif;
 }
+h1 {
+    font-size: 72px;
+    line-height: 82px;
+    text-align: center;
+    margin-top: 32px;
+    margin-bottom: 24px;
+    font-weight: 800;
+    color: #141414;
+}
+h2:not(.casacontent h2, .form h2) {
+    font-size: 56px;
+    font-weight: 800;
+    line-height: 68px;
+    text-align: center;
+    color: #141414;
+    margin: 32px 0px;
+}
+h3 {
+    font-size: 32px;
+    font-weight: 600;
+    line-height: 40px;
+    color: #141414;
+    margin: 0;
+}
+h4 {
+    font-size: 24px;
+    font-weight: 700;
+    line-height: 34px;
+    margin-bottom: 35px;
+    color: #141414;
+}
+h5, .form label {
+    font-size: 20px;
+    line-height: 28px;
+    font-weight: 600;
+    color: #686868;
+    margin: 0;
+}
+h6 {
+    font-size: 18px;
+    line-height: 30px;
+    color: #141414;
+    font-weight: 600;
+    margin: 0;
+}
+p {
+    font-family: Manrope;
+    font-size: 24px;
+    line-height: 36px;
+    color: #686868;
+    text-align: center;
+    margin: 0;
+}
+.carditems .aboutcard p,
+.casaoffers .casacontent p,
+.paystep .carditems p,
+.footer p,
+.row .cardsales .cardfooter p,
+.form input::placeholder {
+    font-size: 20px;
+    line-height: 32px;
+    text-align: left;
+}
+.container .about .joinnow p {
+    text-align: left;
+}
+button {
+    font-family: manrope;
+    font-size: 20px;
+    font-weight: 600;
+    line-height: 26px;
+    padding: 16px 40px;
+    border: none;
+    border-radius: 999px;
+    background-color: #0f4e23;
+    color: #ffffff;
+}
 .container {
     max-width: 1440px;
     padding: 0;
@@ -33,17 +110,6 @@ body {
 .nav-btns {
     width: 323px;
 }
-
-:where(.nav-btns, .get-btn, .joinnow, .member) button {
-    font-family: manrope;
-    font-size: 20px;
-    font-weight: 600;
-    line-height: 26px;
-    letter-spacing: 0;
-    padding: 16px 40px;
-    border: none;
-    border-radius: 999px;
-}
 .nav-btns .btn-in {
     background-color: #dfede3;
     color: #0f4e23;
@@ -57,45 +123,25 @@ body {
     max-width: 1042px;
     margin: 141px auto 130px auto;
 }
-.container .text-container .ptitle {
+.ptitle {
     max-width: 279px;
     border-radius: 999px;
     padding: 8px 24px;
     font-size: 20px;
-    font-weight: 500;
+    font-weight: 600;
     line-height: 26px;
     text-align: center;
     color: #0f4e23;
     background-color: #dfede3;
-    margin: 0 auto;
 }
-.container .text-container h1 {
-    font-size: 72px;
-    line-height: 82px;
-    font-weight: 800;
-    text-align: center;
-    padding-top: 32px;
-    padding-bottom: 24px;
-    margin: 0 auto;
+.content .container .text-container .ptitle {
+    font-weight: 500;
 }
-.container .text-container p {
-    font-family: Manrope;
-    font-size: 24px;
-    line-height: 36px;
-    text-align: center;
-    color: #686868;
-    margin-bottom: 48px;
+.container .text-container button {
+    margin-top: 48px;
 }
-
-:where(.get-btn, .joinnow, .member) button {
-    background-color: #0f4e23;
-    color: #fff;
-    margin: 0 auto;
-}
-
 .row .col {
     max-width: 457px;
-    height: 665px;
     padding: 46px 28px;
     border-radius: 24px;
 }
@@ -113,14 +159,6 @@ body {
 .cardtitle {
     gap: 24px;
 }
-.cardtitle h3 {
-    font-size: 32px;
-    font-weight: 600;
-    line-height: 40px;
-    color: #141414;
-    max-width: 334px;
-    margin: 0;
-}
 .row .cardsales .cardfooter {
     padding: 16px 24px;
     background-color: #BFE5A6;
@@ -128,24 +166,14 @@ body {
     height: 64px;
     gap: 8px;
 }
-.row .cardsales .cardfooter p{
-    font-size: 20px;
-    font-weight: 400;
-    line-height: 32px;
-    margin: 0;
-}
 .companies {
     margin-top: 5px;
     margin-bottom: 160px;
-    height: 168px;
+    padding: 50px 0px;
     background-color: #0f4e23;
     gap: 36px;
 }
-.companies .container p {
-    width: 204px;
-    font-size: 24px;
-    font-weight: 700;
-    line-height: 34px;
+.companies .container h4 {
     color: #f8f8f8;
     margin: 0px;
     vertical-align: middle;
@@ -158,39 +186,19 @@ body {
     width: 1200px;
     gap: 96px;
 }
-.container .abouttitle {
-    width: 680px;
-}
-.container .abouttitle p {
+.container .about .ptitle {
     width: 234px;
-    padding: 8px 24px;
-    margin-bottom: 32px;
-    border-radius: 999px;
-    background-color: #dfede3;
-    font-family: Manrope;
-    font-weight: 600;
-    font-size: 20px;
-    line-height: 26px;
-    color: #0f4e23;
 }
-.container .abouttitle h2 {
-    font-size: 56px;
-    font-weight: 800;
-    line-height: 68px;
-    color: #141414;
-    margin: 0;
+.container .about h2 {
+    width: 680px;
+    text-align: left;
+    margin-top: 32px;
 }
 .container .joinnow {
     width: 619px;
 }
-.container .joinnow p {
-    font-family: Manrope;
-    font-size: 24px;
-    line-height: 36px;
-    color: #686868;
-    margin-bottom: 32px;
-}
 .container .joinnow button {
+    margin-top: 32px;
     width: 166px;
 }
 .carditems {
@@ -205,49 +213,26 @@ body {
 }
 .carditems .aboutcard:last-child {
     background-color: #0f4e23;
-    color: #fff;
+}
+.container .carditems .aboutcard h3 {
+    font-weight: 700;
 }
 .carditems .aboutcard:last-child p {
     color: #ffffff;
 }
 
-.container .carditems .aboutcard h3 {
-    font-size: 32px;
-    font-weight: 700;
-    line-height: 40px;
-    margin-bottom: 24px;
+.container .carditems .aboutcard:last-child h3 {
+    color: #ffffff;
 }
 .container .carditems .aboutcard img {
-    margin-bottom: 24px;
-}
-
-:where(.aboutcard, .cardtext, .casacontent) p {
-    font-family: Manrope;
-    font-weight: 400;
-    font-size: 20px;
-    line-height: 32px;
-    color: #686868;
-    margin: 0;
+    margin: 24px 0;
 }
 .paystep {
     padding: 160px 240px;
     background-color: #f8f8f8;
 }
-.paystep .container .text-container .howit {
-    max-width: 168px;
-}
-.paystep .container .text-container h1 {
-    font-size: 56px;
-    line-height: 68px;
-    font-weight: 800;
-    text-align: center;
-    padding: 32px 0px;
-}
 .paystep .container .text-container {
     max-width: 878px;
-    margin: 0 auto;
-}
-.paystep .container .text-container p{
     margin: 0 auto;
 }
 .paystep .container {
@@ -258,7 +243,6 @@ body {
 }
 .paystep .row .col {
     max-width: 456px;
-    height: 718px;
     padding: 36px 29px;
     background-color: #fff;
     border-radius: 25px;
@@ -266,14 +250,12 @@ body {
 .paystep .row .col .cardimg {
     margin-bottom: 36px;
 }
-:where(.cardtext, .itemlist) h4 {
-    font-size: 24px;
-    line-height: 34px;
-    font-weight: 700;
-    margin-bottom: 24px;
+.paystep .carditems .row .cardtext h4,
+.casalist .itemlist h4 {
+    margin: 0;
 }
 .paystep .row .col .cardtext p {
-    margin-bottom: 24px;
+    margin: 24px 0px;
 }
 .paystep .row .col .cardfooter p {
     font-size: 18px;
@@ -287,16 +269,14 @@ body {
    margin-top: 8px;
 }
 .casaoffers {
-    margin: 160px 0 0 0;
+    padding-top: 160px;
 }
-.casaoffers .container {
-    margin-bottom: 130px;
+.casaoffers .container .text-container,
+.price .container .text-container {
+    margin: 0px auto 130px auto;
 }
 .container .casa {
     max-width: 822px;
-}
-.container .casa p {
-    margin: 0;
 }
 .casaoffers .contentitem {
     padding: 80px 32px;
@@ -306,22 +286,181 @@ body {
 .casaoffers .container .casacontent {
     max-width: 576px;
 }
-.casaoffers .casacontent h2 {
+.casaoffers .casacontent h2,
+.contact .form h2 {
     font-size: 32px;
     line-height: 40px;
     font-weight: 600;
     margin-bottom: 36px;
 }
+
 .casaoffers .casacontent .casalist {
     margin: 40px 0;
 }
 .casalist .itemlist:not(:last-child) {
     margin-bottom: 24px;
 }
-.casalist .itemlist h4 {
-    margin: 0;
-}
 .casalist .itemlist img {
     margin-right: 23px;
 }
+.price{
+    padding: 160px 0px
+}
+.price .carditems {
+    margin: 0 auto;
+}
+.price .col {
+    max-width: 457px;
+    padding: 40px 36px;
+    background-color: #f2f2f2;
+    border-radius: 25px;
+}
+.price .col:nth-child(2) {
+    background-color: #0f4e23;
+    color: #fff;
+}
+.price .col h4 {
+    color: #686868;
+    margin: 0;
+}
+.price .col:nth-child(2) h4,
+.price .col:nth-child(2) h2,
+.price .col:nth-child(2) h5 {
+    color: #fff;
+}
+.price .col h2 {
+    font-size: 48px;
+    font-weight: 700;
+    text-align: left;
+    margin: 24px 0px 36px 0px;
+}
+.price .col sub {
+    font-family: Manrope;
+    font-size: 16px;
+    color: #686868;
+    margin-left: 16px;
+}
+.price .col button {
+    width: 100%;
+    background-color: #fff;
+    color: #141414;
+    padding: 15px 129px;
+    border-radius: 50px;
+}
+.price .col:nth-child(2) button {
+    background-color: #F1F68E;
+}
+.price .col h5 {
+    margin: 36px 0;
+}
+.price .col .includes {
+    padding: 36px;
+    border-radius: 25px;
+    background-color: #fff
+}
+.price .col .includes h5 {
+    font-family: Manrope;
+    line-height: 26px;
+    color: #141414;
+    margin: 0px 0px 36px 0px;
+}
+.price .col .includes ul:not(:last-child) {
+    margin-bottom: 16px;
+}
+.price .col .includes ul li img {
+    margin-right: 16px;
+}
+.contact {
+    padding: 160px 0px;
+    background-color: #f8f8f8;
+}
+.contact .container .text-container {
+    margin: 0 auto 130px auto;
+}
+.contact .container .form {
+    width: 702px;
+    padding: 50px 80px;
+    border-radius: 25px;
+    background-color: #fff;
+}
+.form label {
+    margin-bottom: 24px;
+}
+.form input, .form textarea {
+    padding: 18px 30px 18px 30px;
+    border-radius: 12px;
+    background-color: #f2f2f2;
+    border: none;
+}
+.form-control:focus {
+    outline: 1px solid #f2f2f2;
+    box-shadow: none;
+}
+.form button {
+    width: 100%;
+}
+.cashflow {
+    margin-top: 160px;
+}
+.cashflow .container {
+    padding: 130px 175px;
+    border-radius: 25px;
+    background-color: #0f4e23;
+}
+.cashflow .container .text-container {
+    margin: 0;
+}
+.cashflow .container .text-container h1,
+.cashflow .container .text-container p {
+    padding: 0;
+    color: #fff;
+    margin-bottom: 36px;
+}
+.cashflow .container .text-container button {
+    padding: 16px 32px;
+    background-color: #F1F68E;
+    color: #141414;
+}
+.footer {
+    padding: 130px 0px 70px 0px;
+}
+.footer .container {
+    max-width: 1452px
+}
+.footer .container .logo-content p {
+    margin: 36px 0px;
+}
+
+.footer .container .social-links .socialicons a:not(:last-child) {
+    margin-right: 24px;
+}
+.footer .container .links-content ul li:not(:last-child) {
+    margin-bottom: 24px;
+}
+.footer .container .links-content .location:not(:last-child) {
+    margin-bottom: 40px;
+}
+.footer .container .links-content .location img {
+    margin-right: 16px;
+}
+.footer .container .links-content .location .addresstitle {
+    margin-top: 8px;
+}
+.footer .container hr {
+    margin-top: 80px;
+    margin-bottom: 32px;
+}
+.footer .container .footer-below p{
+    font-family: Roboto;
+    font-size: 14px;
+    font-weight: 600;
+    line-height: 24px;
+}
+.footer .container .footer-below p:not(.copyright p) {
+    margin-right: 36px;
+}
+a {
+    text-decoration: none;
+}
+
 

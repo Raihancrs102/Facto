@@ -44,7 +44,7 @@ const FeatureCard = () => {
         <div className="container carditems">
             <div className="row m-0 d-flex justify-content-between">
                 {cardsData.map((card, index) => (
-                    <div key={index} className={`col ${card.className} d-flex flex-column`}>
+                    <div key={index} className={`col ${card.className}`}>
                         <div className="cardimg">
                             <img src={card.image} alt={card.imageAlt} />
                         </div>

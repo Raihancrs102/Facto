@@ -26,7 +26,7 @@ const LogoArea = () => {
     <>
     <div className="companies d-flex align-items-center">
                 <div className="container d-flex justify-content-between">
-                    <p>Trusted by<br/> Top Companies</p>
+                    <h4>Trusted by<br/> Top Companies</h4>
                     <span></span>
                     <div className="logo d-flex justify-content-between align-items-center">
                         {companyLogo.map((logo, index) => (

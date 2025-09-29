@@ -43,8 +43,8 @@ const AboutArea = () => {
   return (
     <div className="container">
       <div className="about d-flex justify-content-between">
-        <div className="abouttitle">
-          <p>About Casa Service</p>
+        <div>
+          <p className="ptitle">About Casa Service</p>
           <h2>{aboutData.title}</h2>
         </div>
         <div className="joinnow">

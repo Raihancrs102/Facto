@@ -8,8 +8,12 @@ const WhyCasa = () => {
       <Section
         className={'casa'}
         preTitle = {'Why casa different'}
-        pClassName = {'howit'}
-        title = {'Why CASA Stands Out from the Rest'}
+        pClassName = {''}
+        title = {
+          <>
+            Why CASA Stands Out<br/>from the Rest
+          </>
+        }
         description = {'Empowering businesses with faster cash access, CASA provides a secure, fast, and flexible solution to get early payments for credit card sales.'}
         dCalasName = {'how'}
     />
