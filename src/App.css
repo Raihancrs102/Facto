@@ -1,5 +1,9 @@
 @import url('https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
 @import url('https://fonts.googleapis.com/css2?family=Manrope:wght@200..800&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+* {
+    box-sizing: border-box;
+}
+
 body {
     padding: 0;
     margin: 0;
@@ -63,6 +67,7 @@ p {
 .paystep .carditems p,
 .footer p,
 .row .cardsales .cardfooter p,
+.reviews .testimonial .content p,
 .form input::placeholder {
     font-size: 20px;
     line-height: 32px;
@@ -228,7 +233,7 @@ button {
     margin: 24px 0;
 }
 .paystep {
-    padding: 160px 240px;
+    padding: 160px 0px;
     background-color: #f8f8f8;
 }
 .paystep .container .text-container {
@@ -257,11 +262,13 @@ button {
 .paystep .row .col .cardtext p {
     margin: 24px 0px;
 }
-.paystep .row .col .cardfooter p {
+.paystep .row .col .cardfooter p,
+.reviews .container .swiper-wrapper .swiper-slide .testimonial .ownername p {
     font-size: 18px;
     line-height: 30px;
     font-weight: 600;
 }
+
 .paystep .row .col .cardfooter ul li {
    column-gap: 16px;
 }
@@ -302,6 +309,48 @@ button {
 }
 .casalist .itemlist img {
     margin-right: 23px;
+}
+.reviews .container .swiper,
+.reviews .container .swiper .swiper-wrapper{
+    border-radius: 25px
+}
+.reviews .container .swiper-wrapper .swiper-slide .testimonial {
+    padding: 80px 79px;
+    background-color: #f8f8f8;
+    border-radius: 25px;
+}
+.reviews .container .swiper-wrapper .swiper-slide .testimonial .content {
+    margin: 40px 0px;
+}
+.reviews .container .swiper-wrapper .swiper-slide .testimonial .content h4 {
+    font-family: Manrope;
+    font-size: 32px;
+    font-weight: 700;
+    line-height: 50px;
+    margin-bottom: 24px;
+}
+.reviews .container .swiper-wrapper .swiper-slide .testimonial .ownername img {
+    margin-right: 24px;
+}
+.reviews .container .swiper-wrapper .swiper-slide .testimonial .ownername h5 {
+    color: #141414;
+    margin-bottom: 8px;
+}
+.custom-swiper-pagination {
+    display: flex;
+    justify-content: center;
+    margin-top: 130px
+}
+.reviews .custom-swiper-pagination .swiper-pagination-bullet {
+    width: 24px;
+    height: 24px;
+    background-color: #dfede3;
+}
+.reviews .custom-swiper-pagination .swiper-pagination-bullet:nth-child(2) {
+    margin: 0px 36px;
+}
+.reviews .custom-swiper-pagination .swiper-pagination-bullet-active {
+    background-color: #0f4e23;
 }
 .price{
     padding: 160px 0px
@@ -462,5 +511,8 @@ button {
 a {
     text-decoration: none;
 }
+
+
+
 
 

@@ -1,3 +1,4 @@
+import FeatureArea from "./FeatureArea";
 import Section from "./Section";
 const HeroSection = () => {
     return (
@@ -24,6 +25,7 @@ const HeroSection = () => {
             buttontype = {'button'}
             isFirstHeading = {true}
         />
+        <FeatureArea/>
     </div> 
     </>
     );

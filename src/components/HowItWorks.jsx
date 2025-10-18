@@ -5,7 +5,7 @@ import FeatureCard from './FeatureCard';
 const HowItWorks = () => {
   return (
     <>
-    <div className="paystep">
+    <div className="paystep d-flex flex-column align-items-center">
       <Section
         className=''
         preTitle = 'How it works'
